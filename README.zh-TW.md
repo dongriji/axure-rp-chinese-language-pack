@@ -48,6 +48,8 @@
 
 也可以只取倉庫裡的原始檔案：繁體 [`zh-TW/lang/default`](zh-TW/lang/default)、简体 [`zh-CN/lang/default`](zh-CN/lang/default)。
 
+不想翻檔案列表的話，直接到 [Releases](https://github.com/dongriji/axure-rp-chinese-language-pack/releases/latest) 下載打包好的 zip 比較快。
+
 百度網盤備用位址（之後的更新會同步到這裡，連結不變）：
 
 - 連結：https://pan.baidu.com/s/1O13BajYsWm6ovUfnV2E2yA?pwd=ax11
