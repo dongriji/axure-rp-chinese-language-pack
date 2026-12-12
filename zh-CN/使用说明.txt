@@ -1,0 +1,21 @@
+本汉化包首发于Axure中文网，详细汉化说明、汉化包下载或更新、软件下载、正版授权购买请访问：
+https://www.axure.com.cn/
+
+汉化包下载或更新备用地址：
+链接：https://pan.baidu.com/s/1O13BajYsWm6ovUfnV2E2yA?pwd=ax11 
+提取码：ax11（注意提取码后两位是数字十一）
+
+
+文字版汉化教程：
+【Windows】复制整个lang文件夹到安装目录下即可，一般是C:\Program Files (x86)\Axure\Axure RP 10/11
+【MacOS】安装成功后先打开一次程序（务必），再点击 前往 —— 应用程序，找到Axure RP 10/11，右键，选“显示包内容”，进入Contents/MacOs目录，复制lang文件夹到此目录下即可
+
+★★★★Mac系统用户注意★★★★
+部分Mac系统使用汉化包可能导致软件报错，原因可能是部分词条与系统冲突，请访问Axure中文网获取修复版https://www.axure.com.cn/88390
+
+
+视频版汉化教程：
+【Windows】https://www.bilibili.com/video/BV1nV411j7RZ
+【macOS】https://www.bilibili.com/video/BV1XS4y1S7yc
+
+如网盘链接失效，新链接会更新在视频置顶评论中。

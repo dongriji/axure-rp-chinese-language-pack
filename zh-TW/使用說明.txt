@@ -1,0 +1,20 @@
+本中文化包首發於 Axure 中文網。詳細中文化說明、中文化包下載或更新、軟體下載、正版授權購買，請前往：
+
+https://www.axure.com.cn/
+
+中文化包下載或更新備用網址：
+連結：https://pan.baidu.com/s/1O13BajYsWm6ovUfnV2E2yA?pwd=ax11
+提取碼：ax11（請注意提取碼後兩位是數字十一）
+
+文字版中文化教學：
+【Windows】將整個 lang 資料夾複製到安裝目錄下即可，通常是 C:\Program Files (x86)\Axure\Axure RP 10/11
+【MacOS】安裝成功後請務必先開啟程式一次，再點選「前往」→「應用程式」，找到 Axure RP 10/11，按一下滑鼠右鍵，選擇「顯示套件內容」，進入 Contents/MacOs 目錄，將 lang 資料夾複製到此目錄下即可
+
+★★★★Mac 系統使用者請注意★★★★
+部分 Mac 系統使用中文化包可能導致軟體發生錯誤，原因可能是部分詞條與系統衝突，請前往 Axure 中文網取得修復版：https://www.axure.com.cn/88390
+
+影片版中文化教學：
+【Windows】https://www.bilibili.com/video/BV1nV411j7RZ
+【macOS】https://www.bilibili.com/video/BV1XS4y1S7yc
+
+若網盤連結失效，新連結會更新在影片置頂留言中。
